@@ -1,11 +1,15 @@
 # Python爬取微信公众号文章
 ### awesome-python-io\test-code\webspider\test_wechat_spider.py 代码可正常运行
+
 ```
 爬取微信公众号有三种方法：
 第一种：用搜狗微信公众号搜过，这个只能收到前10条；
 第二种：用fiddler或手机抓包，从访问链接去获得appmsg_token，发现虽然这个值就在html页面里，
 但只有抓包的数据里含有效值，直接访问的是空的，而且还有时效性。这样，每次都要抓包获取，就很麻烦。
 第三种：就是这种用公众号搜公众号的，虽然速度慢点，但便捷了不少。
+
+使用flask和redis设置代理池处理反爬，抓取微信公众号文章。
+https://github.com/lodely/Spider_WeiXinArticle
 ```
 
 ## 公众号爬取方式
