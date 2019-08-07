@@ -1,5 +1,5 @@
 # Python爬取微信公众号文章
-
+### awesome-python-io\test-code\webspider\test_wechat_spider.py 代码可正常运行
 ```
 爬取微信公众号有三种方法：
 第一种：用搜狗微信公众号搜过，这个只能收到前10条；
